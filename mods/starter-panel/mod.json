@@ -1,0 +1,10 @@
+{
+  "version": "0.1.0",
+  "title": "Agent status",
+  "place": "none",
+  "overlay": {
+    "kind": "window",
+    "width": 280,
+    "height": 220
+  }
+}

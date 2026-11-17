@@ -1,0 +1,48 @@
+[[check]]
+id = "quality"
+rules = ["C1", "C2", "C3", "C4", "C5", "C7", "C23"]
+run = "npm run check"
+output = "exit"
+
+[[check]]
+id = "secrets"
+rules = ["C10"]
+run = "gitleaks git --redact --no-banner"
+output = "exit"
+
+[[artifact]]
+heading = "TL;DR (for humans)"
+rules = ["C39"]
+first = true
+
+[[artifact]]
+heading = "Problem"
+rules = ["C11"]
+
+[[artifact]]
+heading = "Data design"
+rules = ["C12"]
+
+[[artifact]]
+heading = "Reuse"
+rules = ["C16"]
+
+[[artifact]]
+heading = "Alternatives"
+rules = ["C17"]
+
+[[artifact]]
+heading = "Rule conflicts"
+rules = ["C18"]
+
+[[artifact]]
+heading = "Performance"
+rules = ["C28", "C29"]
+
+[[artifact]]
+heading = "Scope"
+rules = ["C30", "C32"]
+
+[[artifact]]
+heading = "Proof"
+rules = ["C37"]

@@ -1,0 +1,31 @@
+{
+  "name": "herdr-mod-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "herdr": {
+    "kind": "mod",
+    "name": "starter-panel"
+  },
+  "scripts": {
+    "prepare": "git config core.hooksPath .githooks",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test tests/*.test.js",
+    "check": "npm run lint && npm run format:check && npm run file-length && npm test",
+    "file-length": "node scripts/file-length.js",
+    "install:herdr": "node scripts/install.js",
+    "check:herdr": "herdr-app check mods/starter-panel"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.15.0",
+    "prettier": "3.10.1"
+  }
+}
